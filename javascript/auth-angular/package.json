@@ -1,0 +1,55 @@
+{
+  "name": "@oxigen-ca/auth-angular",
+  "version": "0.1.0",
+  "description": "Angular bindings for Oxigen Auth: reactive session, PKCE callback and route guards.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "oxigen-source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "keywords": [
+    "oxigen",
+    "authentication",
+    "oidc",
+    "angular"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@oxigen-ca/auth-js": "0.1.0"
+  },
+  "peerDependencies": {
+    "@angular/core": "^21.2.0",
+    "@angular/common": "^21.2.0",
+    "@angular/router": "^21.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxigenapps/oxigen-auth-sdks.git",
+    "directory": "javascript/auth-angular"
+  },
+  "bugs": {
+    "url": "https://github.com/oxigenapps/oxigen-auth-sdks/issues"
+  }
+}

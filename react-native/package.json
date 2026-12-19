@@ -1,0 +1,44 @@
+{
+  "name": "@oxigen-ca/auth-react-native",
+  "version": "0.1.0",
+  "description": "Oxigen Auth for React Native and Expo apps: system-browser sign-in with PKCE, secure token storage, refresh and sign-out.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "react-native": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxigenapps/oxigen-auth-sdks.git",
+    "directory": "react-native"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "oxigen",
+    "react-native",
+    "expo",
+    "oidc",
+    "oauth2",
+    "pkce"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "@oxigen-ca/auth-js",
+  "version": "0.1.0",
+  "description": "Oxigen Auth browser SDK: OpenID Connect sign-in with PKCE, verified ID tokens, automatic refresh and logout for single-page apps.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "oxigen-source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "oxigen",
+    "authentication",
+    "oidc",
+    "pkce",
+    "spa"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "jose": "6.2.17"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxigenapps/oxigen-auth-sdks.git",
+    "directory": "javascript/auth-js"
+  },
+  "bugs": {
+    "url": "https://github.com/oxigenapps/oxigen-auth-sdks/issues"
+  }
+}

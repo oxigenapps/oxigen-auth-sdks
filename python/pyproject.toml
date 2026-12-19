@@ -1,0 +1,29 @@
+[project]
+name = "oxigen-auth"
+version = "0.1.0"
+description = "Oxigen Auth for Python servers: sign-in, token validation, machine tokens and the management API."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+authors = [{ name = "Oxigen" }]
+keywords = ["oxigen", "oidc", "openid-connect", "oauth2", "jwt", "authentication"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Topic :: Internet :: WWW/HTTP :: Session",
+]
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/oxigenapps/oxigen-auth-sdks/tree/main/python"
+Issues = "https://github.com/oxigenapps/oxigen-auth-sdks/issues"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["oxigen_auth"]

@@ -1,0 +1,51 @@
+{
+  "name": "@oxigen-ca/auth-react",
+  "version": "0.1.0",
+  "description": "React bindings for the Oxigen Auth browser SDK: provider, hook and route guard.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "oxigen-source": "./src/index.tsx",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "oxigen",
+    "authentication",
+    "react",
+    "oidc"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@oxigen-ca/auth-js": "0.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxigenapps/oxigen-auth-sdks.git",
+    "directory": "javascript/auth-react"
+  },
+  "bugs": {
+    "url": "https://github.com/oxigenapps/oxigen-auth-sdks/issues"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "@oxigen-ca/auth-vue",
+  "version": "0.1.0",
+  "description": "Vue bindings for Oxigen Auth: reactive session, PKCE callback and route guards.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "oxigen-source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "keywords": [
+    "oxigen",
+    "authentication",
+    "oidc",
+    "vue"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@oxigen-ca/auth-js": "0.1.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0",
+    "vue-router": "^4.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxigenapps/oxigen-auth-sdks.git",
+    "directory": "javascript/auth-vue"
+  },
+  "bugs": {
+    "url": "https://github.com/oxigenapps/oxigen-auth-sdks/issues"
+  }
+}

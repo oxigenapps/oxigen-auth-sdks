@@ -1,0 +1,14 @@
+{
+  "name": "oxigen/oxigen-auth",
+  "description": "Oxigen Auth for PHP servers: sign-in, token validation, machine tokens and the management API.",
+  "type": "library",
+  "license": "Apache-2.0",
+  "keywords": ["oxigen", "oidc", "openid-connect", "oauth2", "jwt", "authentication"],
+  "homepage": "https://github.com/oxigenapps/oxigen-auth-php",
+  "support": {
+    "issues": "https://github.com/oxigenapps/oxigen-auth-sdks/issues",
+    "source": "https://github.com/oxigenapps/oxigen-auth-php"
+  },
+  "require": { "php": ">=8.1", "ext-openssl": "*", "ext-json": "*" },
+  "autoload": { "psr-4": { "Oxigen\\Auth\\": "src/" } }
+}
