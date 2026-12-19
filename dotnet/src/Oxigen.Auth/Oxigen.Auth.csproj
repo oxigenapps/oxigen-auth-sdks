@@ -7,7 +7,7 @@
     <NoWarn>CS1591</NoWarn>
 
     <PackageId>Oxigen.Auth</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Title>Oxigen Auth for .NET</Title>
     <Description>Oxigen Auth for .NET servers: sign-in, token validation, machine tokens and the management API.</Description>
     <Authors>Oxigen</Authors>
